@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-02T03:40:34.743712+00:00",
-  "total_records": 357,
+  "generated_at": "2026-11-13T04:21:36.653000+00:00",
+  "total_records": 360,
   "average_quality": 28.0,
   "quality_distribution": {
     "high (>=80)": 15,
     "medium (60-79)": 10,
-    "low (<60)": 332
+    "low (<60)": 335
   },
   "field_coverage": {
-    "company_name": 357,
-    "country": 342,
+    "company_name": 360,
+    "country": 345,
     "city": 25,
     "address": 25,
     "website": 25,
-    "industry": 357,
+    "industry": 360,
     "company_size": 25,
     "founded_year": 25,
     "parent_company": 25,

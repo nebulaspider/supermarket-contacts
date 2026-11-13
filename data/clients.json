@@ -3945,6 +3945,36 @@
     "data_quality": 24
   },
   {
+    "company_name": "Home Depot",
+    "website": "",
+    "country": "United States",
+    "city": "",
+    "industry": "综合",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_companies_by_revenue",
+    "scraped_at": "2026-11-13T04:21:24.727532Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "China Life Insurance",
+    "website": "",
+    "country": "China",
+    "city": "",
+    "industry": "综合",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_companies_by_revenue",
+    "scraped_at": "2026-11-13T04:21:24.727563Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Ping An Insurance",
+    "website": "",
+    "country": "China",
+    "city": "",
+    "industry": "综合",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_companies_by_revenue",
+    "scraped_at": "2026-11-13T04:21:24.727566Z",
+    "data_quality": 24
+  },
+  {
     "company_name": "China National Petroleum Corporation",
     "website": "",
     "country": "",
