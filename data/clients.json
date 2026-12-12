@@ -3975,6 +3975,16 @@
     "data_quality": 24
   },
   {
+    "company_name": "Hy-Vee",
+    "website": "",
+    "country": "United States",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_supermarket_chains",
+    "scraped_at": "2026-12-12T04:53:28.850797Z",
+    "data_quality": 24
+  },
+  {
     "company_name": "China National Petroleum Corporation",
     "website": "",
     "country": "",
