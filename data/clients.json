@@ -3985,6 +3985,16 @@
     "data_quality": 24
   },
   {
+    "company_name": "Facebook",
+    "website": "",
+    "country": "United States",
+    "city": "",
+    "industry": "科技",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_technology_companies_by_revenue",
+    "scraped_at": "2026-12-13T03:37:52.232728Z",
+    "data_quality": 24
+  },
+  {
     "company_name": "China National Petroleum Corporation",
     "website": "",
     "country": "",
