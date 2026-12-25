@@ -3995,6 +3995,276 @@
     "data_quality": 24
   },
   {
+    "company_name": "Ceconomy",
+    "website": "",
+    "country": "Düsseldorf",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995668Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Macy’s",
+    "website": "",
+    "country": "New York City",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995669Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "H&M",
+    "website": "",
+    "country": "Stockholm",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995670Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Empire Company",
+    "website": "",
+    "country": "Stellarton",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995671Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Nike Direct",
+    "website": "",
+    "country": "Beaverton",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995672Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Wesfarmers",
+    "website": "",
+    "country": "Perth",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995673Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Coupang",
+    "website": "",
+    "country": "Seoul",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995675Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Ross Stores",
+    "website": "",
+    "country": "Dublin",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995676Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "BJ's Wholesale Club",
+    "website": "",
+    "country": "Westborough",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995678Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Conad",
+    "website": "",
+    "country": "Bologna",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995679Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Berkshire-Hathaway Retail",
+    "website": "",
+    "country": "Omaha",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995680Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Fast Retailing",
+    "website": "",
+    "country": "Yamaguchi",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995681Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Wm Morrison Supermarkets",
+    "website": "",
+    "country": "Bradford",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995682Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Alimentation Couche-Tard",
+    "website": "",
+    "country": "Laval",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995684Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "AutoZone",
+    "website": "",
+    "country": "Memphis",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995685Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Decathlon Group",
+    "website": "",
+    "country": "Villeneuve-d’Ascq",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995686Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Kering",
+    "website": "",
+    "country": "Paris",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995687Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "e-mart",
+    "website": "",
+    "country": "Seoul",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995688Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Cencosud",
+    "website": "",
+    "country": "Las Condes",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995689Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Richemont",
+    "website": "",
+    "country": "Bellevue",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995690Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Marks & Spencer",
+    "website": "",
+    "country": "Lancing",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995692Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Kingfisher",
+    "website": "",
+    "country": "London",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995693Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Coop Italia",
+    "website": "",
+    "country": "Casalecchio di Reno",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995694Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Spar Holding",
+    "website": "",
+    "country": "Waalwijk",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995695Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "O'Reilly Automotive",
+    "website": "",
+    "country": "Springfield",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995697Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "S Group",
+    "website": "",
+    "country": "Helsinki",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995698Z",
+    "data_quality": 24
+  },
+  {
+    "company_name": "Chedraui",
+    "website": "",
+    "country": "Xalapa",
+    "city": "",
+    "industry": "零售",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_largest_retail_companies",
+    "scraped_at": "2026-12-25T04:00:08.995699Z",
+    "data_quality": 24
+  },
+  {
     "company_name": "China National Petroleum Corporation",
     "website": "",
     "country": "",
